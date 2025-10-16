@@ -1,0 +1,61 @@
+Microsoft Windows [Version 10.0.26100.6584]
+(c) Microsoft Corporation. All rights reserved.
+
+C:\Users\Lenovo>dir
+ Volume in drive C is Windows
+ Volume Serial Number is E005-2515
+
+ Directory of C:\Users\Lenovo
+
+10/16/2025  09:48 AM    <DIR>          .
+05/06/2025  09:57 AM    <DIR>          ..
+10/16/2025  09:48 AM                 0 ('Agus'
+10/16/2025  09:48 AM                 0 ('Dewi'
+10/16/2025  09:48 AM                 0 ('Dr
+10/16/2025  09:48 AM                 0 ('Dr.Siti'
+10/16/2025  09:48 AM                 0 (1
+10/16/2025  09:48 AM                 0 (2
+10/16/2025  09:48 AM                 0 )
+04/10/2025  09:50 AM             6,579 -1.14-windows.xml
+08/08/2024  04:41 PM    <DIR>          .arduinoIDE
+08/01/2024  03:00 PM    <DIR>          .ms-ad
+08/05/2025  02:22 PM               178 .packettracer
+08/03/2024  04:26 PM    <DIR>          .vscode
+10/16/2025  09:48 AM                 0 cd
+08/05/2025  02:24 PM    <DIR>          Cisco Packet Tracer 8.2.1
+05/06/2025  09:59 AM    <DIR>          Contacts
+10/16/2025  09:48 AM                 0 create
+10/16/2025  09:27 AM    <DIR>          Desktop
+10/15/2025  05:15 PM    <DIR>          Documents
+10/16/2025  09:48 AM                 0 dokter.nama
+10/16/2025  10:01 AM    <DIR>          Downloads
+05/06/2025  09:59 AM    <DIR>          Favorites
+10/16/2025  09:48 AM                 0 FOREIGN
+10/16/2025  09:48 AM                 0 FROM
+10/16/2025  09:48 AM                 0 id_dokter
+10/16/2025  09:48 AM                 0 id_janji_temu
+10/16/2025  09:48 AM                 0 id_pasien
+10/16/2025  09:48 AM                 0 INSERT
+10/16/2025  09:48 AM                 0 janji_temu
+10/16/2025  09:48 AM                 0 janji_temu.id_janji_temu
+10/16/2025  09:48 AM                 0 janji_temu.tanggal
+10/16/2025  09:48 AM                 0 JOIN
+05/06/2025  09:59 AM    <DIR>          Links
+10/16/2025  09:48 AM                 0 mysql
+10/16/2025  09:48 AM                 0 nama
+10/16/2025  09:48 AM                 0 no_telepon
+08/20/2025  09:31 AM    <DIR>          OneDrive
+10/16/2025  09:48 AM                 0 pasien.nama
+08/26/2025  11:36 AM    <DIR>          Pictures
+05/06/2025  09:59 AM    <DIR>          Saved Games
+05/06/2025  09:59 AM    <DIR>          Searches
+10/16/2025  09:48 AM                 0 SELECT
+10/16/2025  09:48 AM                 0 show
+10/16/2025  09:48 AM                 0 spesialisasi
+10/16/2025  09:48 AM                 0 tanggal
+10/16/2025  09:48 AM                 0 use
+08/11/2025  01:05 PM    <DIR>          Videos
+              31 File(s)          6,757 bytes
+              17 Dir(s)  127,231,361,024 bytes free
+
+C:\Users\Lenovo>
